@@ -36,10 +36,22 @@ android {
         debug {
             buildConfigField "String", "TMDB_BASE_URL", "\"${getLocalProperty("TMDB_BASE_URL")}\""
             buildConfigField "String", "TMDB_API_KEY", "\"${getLocalProperty("TMDB_API_KEY")}\""
+            buildConfigField "String", "PREF_NAME", "\"${getLocalProperty("PREF_NAME")}\""
+            buildConfigField "String", "DB_NAME", "\"${getLocalProperty("DB_NAME")}\""
+            buildConfigField "String", "PREF_KEY_CATEGORY", "\"${getLocalProperty("PREF_KEY_CATEGORY")}\""
+            buildConfigField "String", "PREF_KEY_MIN_RATING", "\"${getLocalProperty("PREF_KEY_MIN_RATING")}\""
+            buildConfigField "String", "PREF_KEY_MIN_RELEASE_YEAR", "\"${getLocalProperty("PREF_KEY_MIN_RELEASE_YEAR")}\""
+            buildConfigField "String", "PREF_KEY_SORT_BY", "\"${getLocalProperty("PREF_KEY_SORT_BY")}\""
         }
         release {
             buildConfigField "String", "TMDB_BASE_URL", "\"${getLocalProperty("TMDB_BASE_URL")}\""
             buildConfigField "String", "TMDB_API_KEY", "\"${getLocalProperty("TMDB_API_KEY")}\""
+            buildConfigField "String", "PREF_NAME", "\"${getLocalProperty("PREF_NAME")}\""
+            buildConfigField "String", "DB_NAME", "\"${getLocalProperty("DB_NAME")}\""
+            buildConfigField "String", "PREF_KEY_CATEGORY", "\"${getLocalProperty("PREF_KEY_CATEGORY")}\""
+            buildConfigField "String", "PREF_KEY_MIN_RATING", "\"${getLocalProperty("PREF_KEY_MIN_RATING")}\""
+            buildConfigField "String", "PREF_KEY_MIN_RELEASE_YEAR", "\"${getLocalProperty("PREF_KEY_MIN_RELEASE_YEAR")}\""
+            buildConfigField "String", "PREF_KEY_SORT_BY", "\"${getLocalProperty("PREF_KEY_SORT_BY")}\""
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
