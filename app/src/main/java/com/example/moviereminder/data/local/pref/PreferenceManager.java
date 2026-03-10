@@ -33,19 +33,19 @@ public class PreferenceManager {
         return sharedPreferences.getString(PREF_KEY_CATEGORY, MovieCategory.POPULAR.getValue());
     }
 
-    public void setRate(int rate){
+    public void setMinRate(int rate){
         sharedPreferences.edit().putInt(PREF_KEY_MIN_RATING, rate).apply();
     }
 
-    public int getRate(){
+    public int getMinRate(){
         return sharedPreferences.getInt(PREF_KEY_MIN_RATING, 0);
     }
 
-    public void setYear(int year){
+    public void setMinReleaseYear(int year){
         sharedPreferences.edit().putInt(PREF_KEY_MIN_RELEASE_YEAR, year).apply();
     }
 
-    public int getYear(){
+    public int getMinReleaseYear(){
         return sharedPreferences.getInt(PREF_KEY_MIN_RELEASE_YEAR, 0);
     }
 

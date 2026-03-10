@@ -1,0 +1,36 @@
+<resources>
+    <!-- Reply Preference -->
+    <string-array name="reply_entries">
+        <item>Reply</item>
+        <item>Reply to all</item>
+    </string-array>
+
+    <string-array name="reply_values">
+        <item>reply</item>
+        <item>reply_all</item>
+    </string-array>
+
+    <string-array name="movie_categories_display">
+        <item>Popular</item>
+        <item>Top Rated</item>
+        <item>Upcoming</item>
+        <item>Now Playing</item>
+    </string-array>
+
+    <string-array name="movie_categories_values">
+        <item>popular</item>
+        <item>top_rated</item>
+        <item>upcoming</item>
+        <item>now_playing</item>
+    </string-array>
+
+    <string-array name="sort_by_display">
+        <item>Release Date</item>
+        <item>Rating</item>
+    </string-array>
+
+    <string-array name="sort_by_values">
+        <item>release_date</item>
+        <item>rating</item>
+    </string-array>
+</resources>

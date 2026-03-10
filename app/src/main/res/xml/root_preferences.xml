@@ -1,0 +1,33 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Filter">
+        <ListPreference
+            app:defaultValue="popular"
+            app:entries="@array/movie_categories_display"
+            app:entryValues="@array/movie_categories_values"
+            app:key="@string/movie_category_key"
+            app:title="Category"
+            app:useSimpleSummaryProvider="true" />
+
+        <Preference
+            app:key="@string/movie_min_rating_key"
+            app:title="Movie with rate from" />
+
+        <Preference
+            app:key="@string/movie_min_release_year_key"
+            app:title="From Release year" />
+    </PreferenceCategory>
+
+
+    <PreferenceCategory android:title="Sort">
+        <ListPreference
+            app:defaultValue="release_date"
+            app:entries="@array/sort_by_display"
+            app:entryValues="@array/sort_by_values"
+            app:key="@string/movie_sort_by_key"
+            app:title="Sort By"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
